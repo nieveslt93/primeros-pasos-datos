@@ -1,0 +1,5393 @@
+{
+  "version": "2026-12-04",
+  "nota": "Calendario infantil sistemático (población sana). Grupos de riesgo, prematuros y pautas de rescate no incluidos.",
+  "comunidades": {
+    "andalucia": {
+      "nombre": "Andalucía",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario sistemático de vacunaciones e inmunizaciones de Andalucía 2026 (Instrucción DGSPyOF-1/2026), Junta de Andalucía",
+        "url": "https://www.andavac.es/wp-content/uploads/instrucciones/Instruccion_Calendario_Vacunacion_Andalucia_cambios_resaltados.pdf",
+        "web": "https://www.andavac.es/nuevo-calendario-de-vacunaciones-e-inmunizaciones-2026/",
+        "fechaDocumento": "2026-01-26",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la campaña de gripe, en cualquier trimestre o en los 6 meses después del parto"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "En cualquier trimestre o en los 6 meses después del parto"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "andalucia-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "andalucia-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Temporada de octubre a marzo: los nacidos de abril a septiembre, desde la última semana de septiembre; los nacidos de octubre a marzo, lo antes posible tras nacer",
+          "estacional": true
+        },
+        {
+          "id": "andalucia-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "andalucia-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "andalucia-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de octubre de 2021",
+          "nacidosDesde": "2021-10-01"
+        },
+        {
+          "id": "andalucia-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de octubre de 2025",
+          "nacidosDesde": "2025-10-01"
+        },
+        {
+          "id": "andalucia-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "andalucia-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "andalucia-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de octubre de 2021",
+          "nacidosDesde": "2021-10-01"
+        },
+        {
+          "id": "andalucia-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Nacidos desde el 1 de octubre de 2023",
+          "nacidosDesde": "2023-10-01"
+        },
+        {
+          "id": "andalucia-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de octubre de 2025",
+          "nacidosDesde": "2025-10-01"
+        },
+        {
+          "id": "andalucia-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "andalucia-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "andalucia-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "andalucia-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "andalucia-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "andalucia-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "andalucia-15m-meningococo-b",
+          "edadMeses": 15,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de octubre de 2021",
+          "nacidosDesde": "2021-10-01"
+        },
+        {
+          "id": "andalucia-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "andalucia-24m-triple-virica",
+          "edadMeses": 24,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ],
+          "condicion": "Segunda dosis, adelantada a los 2 años en 2026 (también la reciben los de 3 años)"
+        },
+        {
+          "id": "andalucia-24m-varicela",
+          "edadMeses": 24,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Segunda dosis, adelantada a los 2 años en 2026 (también la reciben los de 3 años)"
+        },
+        {
+          "id": "andalucia-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "Nacidos desde 2017 con pauta 2, 4 y 11 meses"
+        },
+        {
+          "id": "andalucia-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años; rescate de los 13 a los 18 años"
+        },
+        {
+          "id": "andalucia-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos; rescate hasta los 21 años"
+        },
+        {
+          "id": "andalucia-168m-dtpa",
+          "edadMeses": 168,
+          "vacuna": "dTpa",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina"
+          ],
+          "condicion": "Si no la ha recibido desde los 10 años"
+        }
+      ]
+    },
+    "aragon": {
+      "nombre": "Aragón",
+      "vigencia": "Desde 2024 (Orden SAN/1023/2024)",
+      "fuente": {
+        "titulo": "Orden SAN/1023/2024, calendario sistemático de vacunaciones e inmunizaciones de Aragón, Boletín Oficial de Aragón (13/09/2024)",
+        "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1350780160909",
+        "web": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1350780160909",
+        "fechaDocumento": "2024-09-13",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier momento del embarazo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "aragon-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno, en su primera temporada. Te informarán en el hospital o en tu centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "aragon-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "aragon-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "aragon-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "aragon-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de agosto de 2024",
+          "nacidosDesde": "2024-08-01"
+        },
+        {
+          "id": "aragon-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "aragon-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "aragon-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "aragon-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "aragon-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de agosto de 2024",
+          "nacidosDesde": "2024-08-01"
+        },
+        {
+          "id": "aragon-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ],
+          "condicion": "Solo si la vacuna que se usa lleva dosis a los 6 meses",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "aragon-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de agosto de 2024. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2024-08-01",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "aragon-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "aragon-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "aragon-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "aragon-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "aragon-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "aragon-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "aragon-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "aragon-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "aragon-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "aragon-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "Los vacunados con pauta 2, 4, 6 y 18 meses reciben dTpa sin polio"
+        },
+        {
+          "id": "aragon-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "aragon-144m-varicela",
+          "edadMeses": 144,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "aragon-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "aragon-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "asturias": {
+      "nombre": "Asturias",
+      "vigencia": "2025, con la actualización de la gripe de la temporada 2026-27 (Circular 6/2026)",
+      "fuente": {
+        "titulo": "Calendario de vacunación 2025 y Circular 6/2026 de actualizaciones del Programa de Vacunaciones (11/09/2026), Consejería de Salud del Principado de Asturias. Nirsevimab, inicio del rotavirus y gripe en el embarazo, de la tabla de Asturias del CAV-AEP (04/03/2025)",
+        "url": "https://www.astursalud.es/noticias/-/noticias/programa-de-vacunaciones",
+        "web": "https://www.astursalud.es/noticias/-/noticias/programa-de-vacunaciones",
+        "fechaDocumento": "2026-09-11",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, en el tercer trimestre"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier momento del embarazo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "asturias-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno, en su primera temporada. Te informarán en el hospital o en tu centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "asturias-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "asturias-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "asturias-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "asturias-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "asturias-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "asturias-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "asturias-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "asturias-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "asturias-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "asturias-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "asturias-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2025-01-01",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "asturias-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 meses a 13 años (desde la temporada 2026-27)",
+          "estacional": true
+        },
+        {
+          "id": "asturias-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "asturias-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "asturias-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "asturias-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "asturias-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "asturias-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "asturias-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "asturias-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "asturias-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "asturias-120m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 120,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "A los 10 años, chicas y chicos"
+        },
+        {
+          "id": "asturias-156m-meningococo-acwy",
+          "edadMeses": 156,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 13 años"
+        },
+        {
+          "id": "asturias-156m-dtpa",
+          "edadMeses": 156,
+          "vacuna": "dTpa",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina"
+          ],
+          "condicion": "A los 13 años"
+        }
+      ]
+    },
+    "baleares": {
+      "nombre": "Illes Balears",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario sistemático de vacunaciones e inmunizaciones a lo largo de toda la vida, Illes Balears 2026, Conselleria de Salut",
+        "url": "https://www.caib.es/sites/vacunacions/es/calendario_sistematico_vacunacion_inuminzacions_largo_toda_vida/archivopub.do?ctrl=MCRST5265ZI495018&id=495018",
+        "web": "https://www.caib.es/sites/vacunacions/es/calendario_sistematico_vacunacion_inuminzacions_largo_toda_vida/",
+        "fechaDocumento": "2026-03-30",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, entre las semanas 27 y 36, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "Según la campaña de gripe de cada año"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "baleares-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Nacidos del 1 de abril al 30 de septiembre, al empezar la campaña; los demás, según la campaña de cada año",
+          "estacional": true
+        },
+        {
+          "id": "baleares-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "baleares-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "baleares-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "baleares-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "baleares-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "baleares-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "baleares-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "baleares-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "baleares-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "baleares-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "baleares-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "baleares-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, según la campaña de cada año",
+          "estacional": true
+        },
+        {
+          "id": "baleares-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "baleares-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "baleares-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "baleares-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "baleares-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "baleares-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "baleares-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "baleares-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "baleares-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "baleares-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años; rescate de los 13 a los 18"
+        },
+        {
+          "id": "baleares-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos; rescate de los 13 a los 18"
+        },
+        {
+          "id": "baleares-168m-dtpa",
+          "edadMeses": 168,
+          "vacuna": "dTpa",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina"
+          ]
+        }
+      ]
+    },
+    "canarias": {
+      "nombre": "Canarias",
+      "vigencia": "Desde 2024 (Orden de 24 de mayo de 2024)",
+      "fuente": {
+        "titulo": "Calendario vacunal para todas las edades de la vida en Canarias (Orden de 24 de mayo de 2024, BOC nº 111), Servicio Canario de la Salud",
+        "url": "https://www3.gobiernodecanarias.org/sanidad/scs/content/8c0cd17a-24b7-11ef-a20a-cb62e925941e/CALENDARIO_VACUNACIONES_CANARIAS-2024.pdf",
+        "web": "https://www3.gobiernodecanarias.org/sanidad/scs/contenidoGenerico.jsp?idDocument=3cc62be0-9746-11e0-ba66-75bd8cf93e41&idCarpeta=fd4cc535-588f-11e1-92c3-9195656fdecf",
+        "fechaDocumento": "2024-11-22",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, entre las semanas 28 y 36"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "canarias-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno, en su primera temporada. Te informarán en el hospital o en tu centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "canarias-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "canarias-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "canarias-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2019",
+          "nacidosDesde": "2019-07-01"
+        },
+        {
+          "id": "canarias-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2024",
+          "nacidosDesde": "2024-07-01"
+        },
+        {
+          "id": "canarias-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "canarias-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "canarias-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2019",
+          "nacidosDesde": "2019-07-01"
+        },
+        {
+          "id": "canarias-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "canarias-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2024",
+          "nacidosDesde": "2024-07-01"
+        },
+        {
+          "id": "canarias-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "canarias-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2024. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2024-07-01",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "canarias-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, desde los 6 meses, según la campaña de cada año",
+          "estacional": true
+        },
+        {
+          "id": "canarias-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "canarias-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "canarias-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2019",
+          "nacidosDesde": "2019-07-01"
+        },
+        {
+          "id": "canarias-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "canarias-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "canarias-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "canarias-36m-tetravirica",
+          "edadMeses": 36,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "canarias-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "canarias-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "canarias-144m-varicela",
+          "edadMeses": 144,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "canarias-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "canarias-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "cantabria": {
+      "nombre": "Cantabria",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026, Consejería de Salud, Gobierno de Cantabria (Portal de vacunas de Cantabria). Nirsevimab, rotavirus, fechas de inicio y vacunas del embarazo, de la tabla de Cantabria del CAV-AEP (01/02/2026)",
+        "url": "https://sites.google.com/view/portaldevacunascantabria/inicio/calendarios-de-vacunaci%C3%B3n",
+        "web": "https://sites.google.com/view/portaldevacunascantabria/inicio/calendarios-de-vacunaci%C3%B3n",
+        "fechaDocumento": "2026-01-01",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, en el tercer trimestre"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier momento del embarazo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "cantabria-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Al nacer"
+        },
+        {
+          "id": "cantabria-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno, en su primera temporada. Te informarán en el hospital o en tu centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "cantabria-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "cantabria-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cantabria-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "cantabria-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "cantabria-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "cantabria-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cantabria-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "cantabria-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Desde el 1 de febrero de 2026"
+        },
+        {
+          "id": "cantabria-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "cantabria-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cantabria-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "cantabria-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 meses a 4 años",
+          "estacional": true
+        },
+        {
+          "id": "cantabria-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "cantabria-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cantabria-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "cantabria-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Desde el 1 de febrero de 2026"
+        },
+        {
+          "id": "cantabria-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "cantabria-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "cantabria-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ],
+          "condicion": "Segunda dosis, entre los 3 y los 4 años"
+        },
+        {
+          "id": "cantabria-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Segunda dosis, entre los 3 y los 4 años"
+        },
+        {
+          "id": "cantabria-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "cantabria-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "cantabria-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "cantabria-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "castilla-la-mancha": {
+      "nombre": "Castilla-La Mancha",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Resolución de 14/11/2025, calendario de vacunaciones e inmunizaciones a lo largo de toda la vida en Castilla-La Mancha, Diario Oficial de Castilla-La Mancha (24/11/2025)",
+        "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2025/11/24/pdf/2025_8833.pdf&tipo=rutaDocm",
+        "web": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2025/11/24/html/2025_8833.html&tipo=rutaDocm",
+        "fechaDocumento": "2025-11-24",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, en el tercer trimestre"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier momento del embarazo"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "Según las recomendaciones de cada temporada"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "castilla-la-mancha-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "castilla-la-mancha-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno, en su primera temporada. Te informarán en el hospital o en tu centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "castilla-la-mancha-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2026",
+          "nacidosDesde": "2026-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "castilla-la-mancha-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "castilla-la-mancha-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-48m-triple-virica",
+          "edadMeses": 48,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-48m-varicela",
+          "edadMeses": 48,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "castilla-la-mancha-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "castilla-la-mancha-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos; captación hasta los 22 años"
+        },
+        {
+          "id": "castilla-la-mancha-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "castilla-y-leon": {
+      "nombre": "Castilla y León",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Orden SAN/209/2026, calendario de vacunaciones e inmunizaciones sistemáticas de Castilla y León, Boletín Oficial de Castilla y León (06/03/2026)",
+        "url": "https://bocyl.jcyl.es/boletines/2026/03/06/pdf/BOCYL-D-06032026-45-18.pdf",
+        "web": "https://bocyl.jcyl.es/html/2026/03/06/html/BOCYL-D-06032026-45-18.do",
+        "fechaDocumento": "2026-03-06",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier trimestre"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "Según las recomendaciones de cada temporada"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "castilla-y-leon-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "castilla-y-leon-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Nacidos desde el 1 de abril al 31 de marzo del año siguiente, en su primera temporada de VRS",
+          "estacional": true
+        },
+        {
+          "id": "castilla-y-leon-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2019",
+          "nacidosDesde": "2019-01-01"
+        },
+        {
+          "id": "castilla-y-leon-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "castilla-y-leon-3m-rotavirus-dosis-2",
+          "edadMeses": 3,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "castilla-y-leon-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2019",
+          "nacidosDesde": "2019-01-01"
+        },
+        {
+          "id": "castilla-y-leon-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2024",
+          "nacidosDesde": "2024-01-01"
+        },
+        {
+          "id": "castilla-y-leon-4m-rotavirus-dosis-3",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2023-01-01",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "castilla-y-leon-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 meses a 11 años (intranasal desde los 2 años)",
+          "estacional": true
+        },
+        {
+          "id": "castilla-y-leon-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2019",
+          "nacidosDesde": "2019-01-01"
+        },
+        {
+          "id": "castilla-y-leon-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "castilla-y-leon-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "castilla-y-leon-144m-varicela",
+          "edadMeses": 144,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "castilla-y-leon-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "castilla-y-leon-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "cataluna": {
+      "nombre": "Cataluña",
+      "vigencia": "2025 (sigue vigente en 2026)",
+      "fuente": {
+        "titulo": "Calendari de vacunacions i immunitzacions sistemàtiques, Departament de Salut (Ordre SLT/261/2024, de 26 de desembre)",
+        "url": "https://canalsalut.gencat.cat/web/.content/_A-Z/V/vacunacions/documents/calendari_vacunacions.pdf",
+        "web": "https://canalsalut.gencat.cat/ca/salut-a-z/v/vacunacions/calendari/",
+        "fechaDocumento": "2025-01-24",
+        "revisado": "2026-12-03"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente entre las semanas 27 y 32"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En temporada de gripe"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "cataluna-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "estacional": true,
+          "condicion": "Menores de 12 meses en su primera temporada: nacidos de abril a septiembre, en septiembre-octubre; nacidos de octubre a marzo, preferentemente antes del alta"
+        },
+        {
+          "id": "cataluna-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "cataluna-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cataluna-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "cataluna-2m-rotavirus",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025; desde los 2 meses, número de dosis según la vacuna disponible",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "cataluna-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "cataluna-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cataluna-4m-meningococo-c",
+          "edadMeses": 4,
+          "vacuna": "Meningococo C",
+          "protege": [
+            "meningococo C"
+          ]
+        },
+        {
+          "id": "cataluna-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "cataluna-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "estacional": true,
+          "condicion": "Cada otoño, de 6 a 59 meses"
+        },
+        {
+          "id": "cataluna-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "cataluna-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "cataluna-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "cataluna-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "cataluna-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "cataluna-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "cataluna-15m-hepatitis-a",
+          "edadMeses": 15,
+          "vacuna": "Hepatitis A",
+          "protege": [
+            "hepatitis A"
+          ]
+        },
+        {
+          "id": "cataluna-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "cataluna-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "cataluna-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "cataluna-72m-hepatitis-a",
+          "edadMeses": 72,
+          "vacuna": "Hepatitis A",
+          "protege": [
+            "hepatitis A"
+          ]
+        },
+        {
+          "id": "cataluna-132m-dtpa",
+          "edadMeses": 132,
+          "vacuna": "dTpa",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina"
+          ],
+          "condicion": "A los 11-12 años (6º de primaria)"
+        },
+        {
+          "id": "cataluna-132m-meningococo-acwy",
+          "edadMeses": 132,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 11-12 años si no la ha recibido desde los 10 años; rescate hasta los 18"
+        },
+        {
+          "id": "cataluna-132m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 132,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "A los 11-12 años (6º de primaria)"
+        },
+        {
+          "id": "cataluna-132m-varicela-y-hepatitis-a",
+          "edadMeses": 132,
+          "vacuna": "Varicela y hepatitis A",
+          "protege": [
+            "varicela",
+            "hepatitis A"
+          ],
+          "condicion": "Solo si no está inmunizado o tiene la pauta incompleta",
+          "soloEnAlgunosCasos": true
+        }
+      ]
+    },
+    "ceuta": {
+      "nombre": "Ceuta",
+      "vigencia": "2025",
+      "fuente": {
+        "titulo": "Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025, Consejería de Sanidad y Servicios Sociales, Ciudad Autónoma de Ceuta",
+        "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1946-diciembre/22703-bocce-6472-24-12-2024?Itemid=534",
+        "web": "https://www.ceuta.es/",
+        "fechaDocumento": "2024-12-24",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier trimestre"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "Recomendada en el embarazo; en tu centro de salud te dirán cuándo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "ceuta-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "ceuta-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Antes y durante cada temporada de VRS, en menores de 6 meses: los nacidos desde el 1 de abril del año en que empieza la temporada",
+          "estacional": true
+        },
+        {
+          "id": "ceuta-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "ceuta-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "ceuta-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "ceuta-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "ceuta-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "ceuta-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "ceuta-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "ceuta-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "ceuta-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "ceuta-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "ceuta-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "ceuta-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "ceuta-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "ceuta-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "ceuta-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "ceuta-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "ceuta-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "ceuta-15m-hepatitis-a",
+          "edadMeses": 15,
+          "vacuna": "Hepatitis A",
+          "protege": [
+            "hepatitis A"
+          ]
+        },
+        {
+          "id": "ceuta-24m-hepatitis-a",
+          "edadMeses": 24,
+          "vacuna": "Hepatitis A",
+          "protege": [
+            "hepatitis A"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "ceuta-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "ceuta-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "ceuta-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "Vacunados a los 2, 4 y 11 meses"
+        },
+        {
+          "id": "ceuta-144m-meningococo-b",
+          "edadMeses": 144,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "ceuta-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "ceuta-144m-varicela",
+          "edadMeses": 144,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "ceuta-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos, en el año en que cumplen 12"
+        },
+        {
+          "id": "ceuta-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "comunidad-valenciana": {
+      "nombre": "Comunitat Valenciana",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Resolución de 13 de marzo de 2026, calendario de vacunaciones sistemáticas a lo largo de la vida en la Comunitat Valenciana, DOGV (24/03/2026)",
+        "url": "https://dogv.gva.es/datos/2026/03/24/pdf/2026_8802_es.pdf",
+        "web": "https://dogv.gva.es/es/resultat-dogv?signatura=2026/8802",
+        "fechaDocumento": "2026-03-24",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, preferentemente en la semana 27-28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En cualquier trimestre y después del parto"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "En cualquier trimestre"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "comunidad-valenciana-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "comunidad-valenciana-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno, en su primera temporada. Te informarán en el hospital o en tu centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "comunidad-valenciana-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "comunidad-valenciana-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2024",
+          "nacidosDesde": "2024-01-01"
+        },
+        {
+          "id": "comunidad-valenciana-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "comunidad-valenciana-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2026 (antes, meningococo C)",
+          "nacidosDesde": "2026-01-01"
+        },
+        {
+          "id": "comunidad-valenciana-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2024",
+          "nacidosDesde": "2024-01-01"
+        },
+        {
+          "id": "comunidad-valenciana-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2024. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2024-01-01",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "comunidad-valenciana-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 71 meses (intranasal desde los 2 años)",
+          "estacional": true
+        },
+        {
+          "id": "comunidad-valenciana-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "comunidad-valenciana-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "comunidad-valenciana-24m-tetravirica",
+          "edadMeses": 24,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ],
+          "condicion": "Segunda dosis, entre los 2 y los 4 años"
+        },
+        {
+          "id": "comunidad-valenciana-60m-dtpa-vpi",
+          "edadMeses": 60,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "A los 5-6 años"
+        },
+        {
+          "id": "comunidad-valenciana-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años; captación hasta los 18"
+        },
+        {
+          "id": "comunidad-valenciana-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "comunidad-valenciana-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "extremadura": {
+      "nombre": "Extremadura",
+      "vigencia": "Desde julio de 2025",
+      "fuente": {
+        "titulo": "Resolución de 16 de julio de 2025, calendario común de vacunaciones e inmunizaciones a lo largo de toda la vida de Extremadura, Diario Oficial de Extremadura (28/07/2025)",
+        "url": "https://doe.juntaex.es/pdfs/doe/2025/1440o/25062859.pdf",
+        "web": "https://doe.juntaex.es/pdfs/doe/2025/1440o/25062859.pdf",
+        "fechaDocumento": "2025-07-28",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier trimestre o en los 6 meses después del parto"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "extremadura-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "extremadura-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Nacidos del 1 de abril al 31 de marzo del año siguiente, antes y durante la temporada; los nacidos de octubre a marzo, en las primeras 24-48 horas",
+          "estacional": true
+        },
+        {
+          "id": "extremadura-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "extremadura-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "extremadura-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "extremadura-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 28 de julio de 2025",
+          "nacidosDesde": "2025-07-28"
+        },
+        {
+          "id": "extremadura-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "extremadura-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "extremadura-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "extremadura-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "extremadura-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 28 de julio de 2025",
+          "nacidosDesde": "2025-07-28"
+        },
+        {
+          "id": "extremadura-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "extremadura-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 28 de julio de 2025. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2025-07-28",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "extremadura-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "extremadura-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "extremadura-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "extremadura-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "extremadura-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "extremadura-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "extremadura-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "extremadura-48m-tetravirica",
+          "edadMeses": 48,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "extremadura-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "extremadura-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años, si no la ha recibido desde los 10; captación hasta los 18"
+        },
+        {
+          "id": "extremadura-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos; captación hasta los 18"
+        },
+        {
+          "id": "extremadura-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "galicia": {
+      "nombre": "Galicia",
+      "vigencia": "Desde el 1 de junio de 2026 (Instrucción 1/2026)",
+      "fuente": {
+        "titulo": "Calendario de inmunización a lo largo de toda la vida, Instrucción n.º 1/2026, Programa gallego de vacunación, Xunta de Galicia",
+        "url": "https://extranet.sergas.es/catpb/Docs/cas/Publicaciones/Docs/SaludPublica/PDF-3364-es.pdf",
+        "web": "https://www.sergas.gal/Saude-publica/Calendario-vacinacion?idioma=es",
+        "fechaDocumento": "2026-06-01",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier trimestre (o después del parto si no se vacunó)"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "galicia-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "galicia-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la campaña de cada otoño e invierno: los nacidos durante la campaña, en las primeras horas de vida; los nacidos desde el 1 de abril, al empezar la campaña",
+          "estacional": true
+        },
+        {
+          "id": "galicia-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "galicia-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "galicia-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "galicia-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ]
+        },
+        {
+          "id": "galicia-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "galicia-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "galicia-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "galicia-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "galicia-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ]
+        },
+        {
+          "id": "galicia-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "galicia-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 meses a 11 años",
+          "estacional": true
+        },
+        {
+          "id": "galicia-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "galicia-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "galicia-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "galicia-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "galicia-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "galicia-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "galicia-24m-tetravirica",
+          "edadMeses": 24,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ],
+          "condicion": "Segunda dosis de triple vírica y varicela, adelantada a los 2 años para los nacidos desde 2024"
+        },
+        {
+          "id": "galicia-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "galicia-144m-meningococo-b",
+          "edadMeses": 144,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "A los 12 años (1 o 2 dosis según las que tenga de antes)"
+        },
+        {
+          "id": "galicia-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "galicia-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "galicia-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "la-rioja": {
+      "nombre": "La Rioja",
+      "vigencia": "Desde junio de 2024",
+      "fuente": {
+        "titulo": "Calendario de inmunización a lo largo de toda la vida de La Rioja, Rioja Salud (junio de 2024)",
+        "url": "https://www.riojasalud.es/files/content/salud-publica-consumo/epidemiologia/vacunaciones/Calendario%20de%20inmunizacion%20a%20lo%20largo%20de%20toda%20la%20vida%20de%20La%20Rioja.pdf",
+        "web": "https://www.riojasalud.es/salud-publica-consumo/epidemiologia/vacunaciones/calendario-de-inmunizacion-de-la-rioja",
+        "fechaDocumento": "2024-06-03",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "la-rioja-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "la-rioja-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "En la temporada de VRS, para los menores de 6 meses",
+          "estacional": true
+        },
+        {
+          "id": "la-rioja-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "la-rioja-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "la-rioja-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "la-rioja-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de mayo de 2024",
+          "nacidosDesde": "2024-05-01"
+        },
+        {
+          "id": "la-rioja-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "la-rioja-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "la-rioja-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "la-rioja-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "la-rioja-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de mayo de 2024",
+          "nacidosDesde": "2024-05-01"
+        },
+        {
+          "id": "la-rioja-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, desde los 6 meses, según la campaña de cada año",
+          "estacional": true
+        },
+        {
+          "id": "la-rioja-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "la-rioja-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "la-rioja-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "la-rioja-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "la-rioja-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "la-rioja-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "la-rioja-36m-tetravirica",
+          "edadMeses": 36,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "la-rioja-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "A los 6-7 años (1º de primaria)"
+        },
+        {
+          "id": "la-rioja-132m-meningococo-acwy",
+          "edadMeses": 132,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 11-12 años (6º de primaria)"
+        },
+        {
+          "id": "la-rioja-132m-varicela",
+          "edadMeses": 132,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "la-rioja-132m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 132,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "A los 11-12 años (6º de primaria)"
+        },
+        {
+          "id": "la-rioja-156m-td",
+          "edadMeses": 156,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ],
+          "condicion": "A los 13-14 años (2º de ESO)"
+        }
+      ]
+    },
+    "madrid": {
+      "nombre": "Comunidad de Madrid",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario de vacunación e inmunización para toda la vida 2026 (documento técnico), Consejería de Sanidad",
+        "url": "https://gestiona3.madrid.org/bvirtual/BVCM051747.pdf",
+        "web": "https://www.comunidad.madrid/salud/vacunas",
+        "fechaDocumento": "2026-01-20",
+        "revisado": "2026-12-03"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "Desde la semana 27 de gestación, preferentemente semana 27 o 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En temporada de gripe, en cualquier trimestre"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "Según las recomendaciones de cada temporada"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "madrid-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de AgHBs o su serología es desconocida (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "madrid-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "estacional": true,
+          "condicion": "Temporada 2026-27 desde el 1 de octubre: nacidos desde el 1 de abril de 2026; los nacidos en temporada (octubre-marzo), en el hospital antes del alta"
+        },
+        {
+          "id": "madrid-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "madrid-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "madrid-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "madrid-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de agosto de 2024",
+          "nacidosDesde": "2024-08-01"
+        },
+        {
+          "id": "madrid-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "madrid-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "madrid-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "madrid-4m-meningococo-c",
+          "edadMeses": 4,
+          "vacuna": "Meningococo C",
+          "protege": [
+            "meningococo C"
+          ]
+        },
+        {
+          "id": "madrid-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de agosto de 2024",
+          "nacidosDesde": "2024-08-01"
+        },
+        {
+          "id": "madrid-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "estacional": true,
+          "condicion": "Cada otoño de 6 a 59 meses según el calendario; la campaña 2026-27 la ofrece de 6 meses a 7 años desde el 5 de octubre"
+        },
+        {
+          "id": "madrid-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "madrid-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "madrid-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "madrid-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "madrid-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Desde el 1 de enero de 2026 sustituye a la MenC de los 12 meses"
+        },
+        {
+          "id": "madrid-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "madrid-36m-tetravirica",
+          "edadMeses": 36,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "madrid-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "Nacidos desde el 1 de julio de 2016 con pauta 2, 4 y 11 meses",
+          "nacidosDesde": "2016-07-01"
+        },
+        {
+          "id": "madrid-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "madrid-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ]
+        },
+        {
+          "id": "madrid-168m-dtpa",
+          "edadMeses": 168,
+          "vacuna": "dTpa",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina"
+          ]
+        }
+      ]
+    },
+    "melilla": {
+      "nombre": "Melilla",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Orden nº 3567 de 9 de diciembre de 2025, actualización del calendario vacunal infantil y adultos 2026, Boletín Oficial de Melilla (12/12/2025)",
+        "url": "https://bomemelilla.es/bome/descargar/BOME-A-2025-1322.pdf",
+        "web": "https://bomemelilla.es/bome/BOME-B-2025-6335/articulo/1322",
+        "fechaDocumento": "2025-12-12",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, entre las semanas 28 y 36"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la campaña de gripe, en cualquier momento del embarazo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "melilla-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "melilla-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Menores de 12 meses, solo en campaña (del 1 de octubre al 31 de marzo)",
+          "estacional": true
+        },
+        {
+          "id": "melilla-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "melilla-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "melilla-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "melilla-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "melilla-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "melilla-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "melilla-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "melilla-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "melilla-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "melilla-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "melilla-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025. Solo si la vacuna que se usa lleva 3 dosis",
+          "nacidosDesde": "2025-01-01",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "melilla-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 meses a 17 años",
+          "estacional": true
+        },
+        {
+          "id": "melilla-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "melilla-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "melilla-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de noviembre de 2022",
+          "nacidosDesde": "2022-11-01"
+        },
+        {
+          "id": "melilla-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "melilla-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "melilla-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "melilla-15m-hepatitis-a",
+          "edadMeses": 15,
+          "vacuna": "Hepatitis A",
+          "protege": [
+            "hepatitis A"
+          ]
+        },
+        {
+          "id": "melilla-24m-hepatitis-a",
+          "edadMeses": 24,
+          "vacuna": "Hepatitis A",
+          "protege": [
+            "hepatitis A"
+          ]
+        },
+        {
+          "id": "melilla-36m-tetravirica",
+          "edadMeses": 36,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "melilla-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "melilla-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "melilla-144m-varicela",
+          "edadMeses": 144,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "melilla-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "melilla-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "murcia": {
+      "nombre": "Región de Murcia",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida 2026, Servicio Murciano de Salud",
+        "url": "https://www.murciasalud.es/documents/d/vacunacion/calendario-vacunal-2026-final",
+        "web": "https://www.murciasalud.es/web/vacunacion/murcia",
+        "fechaDocumento": "2026-06-04",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier momento del embarazo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "murcia-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "murcia-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Nacidos del 1 de abril de 2026 al 31 de marzo de 2027: los nacidos en campaña, antes del alta de la maternidad; los nacidos antes, al empezar la campaña en su centro de salud",
+          "estacional": true
+        },
+        {
+          "id": "murcia-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "murcia-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "murcia-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "murcia-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de abril de 2024",
+          "nacidosDesde": "2024-04-01"
+        },
+        {
+          "id": "murcia-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "murcia-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "murcia-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "murcia-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "Nacidos desde el 20 de febrero de 2024",
+          "nacidosDesde": "2024-02-20"
+        },
+        {
+          "id": "murcia-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de abril de 2024",
+          "nacidosDesde": "2024-04-01"
+        },
+        {
+          "id": "murcia-6m-neumococo-conjugada",
+          "edadMeses": 6,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "murcia-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de abril de 2024",
+          "nacidosDesde": "2024-04-01"
+        },
+        {
+          "id": "murcia-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 meses a 11 años (de 2 a 11 años, en el colegio)",
+          "estacional": true
+        },
+        {
+          "id": "murcia-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "murcia-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "murcia-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "murcia-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "murcia-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "murcia-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "murcia-48m-tetravirica",
+          "edadMeses": 48,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "murcia-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "murcia-132m-meningococo-acwy",
+          "edadMeses": 132,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 11 años, en el colegio"
+        },
+        {
+          "id": "murcia-132m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 132,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "A los 11 años, en el colegio; chicas y chicos"
+        },
+        {
+          "id": "murcia-156m-td",
+          "edadMeses": 156,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ],
+          "condicion": "A los 13-14 años"
+        }
+      ]
+    },
+    "navarra": {
+      "nombre": "Navarra",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026 (tabla resumen), Instituto de Salud Pública y Laboral de Navarra",
+        "url": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026.+Tabla+Resumen+(1).pdf/72193058-b02a-04c9-1587-c995b1ca730c",
+        "web": "https://portalsalud.navarra.es/es/epidemiolog%C3%ADa",
+        "fechaDocumento": "2026-04-01",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, desde la semana 27, preferentemente en la 27 o la 28"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier trimestre"
+        },
+        {
+          "id": "covid-embarazo",
+          "vacuna": "COVID-19",
+          "protege": [
+            "COVID-19"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier trimestre"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "navarra-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "navarra-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Al nacer, en el hospital (en la temporada de VRS)",
+          "estacional": true
+        },
+        {
+          "id": "navarra-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "navarra-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "navarra-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "navarra-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ]
+        },
+        {
+          "id": "navarra-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "navarra-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "navarra-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "navarra-4m-meningococo-c",
+          "edadMeses": 4,
+          "vacuna": "Meningococo C",
+          "protege": [
+            "meningococo C"
+          ]
+        },
+        {
+          "id": "navarra-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ]
+        },
+        {
+          "id": "navarra-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "navarra-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "navarra-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "navarra-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ]
+        },
+        {
+          "id": "navarra-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "navarra-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "navarra-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "navarra-36m-triple-virica",
+          "edadMeses": 36,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "navarra-36m-varicela",
+          "edadMeses": 36,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Segunda dosis"
+        },
+        {
+          "id": "navarra-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ],
+          "condicion": "Vacunados a los 2, 4 y 11 meses"
+        },
+        {
+          "id": "navarra-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años; rescate hasta los 18"
+        },
+        {
+          "id": "navarra-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "navarra-168m-td",
+          "edadMeses": 168,
+          "vacuna": "Td",
+          "protege": [
+            "tétanos",
+            "difteria"
+          ]
+        }
+      ]
+    },
+    "pais-vasco": {
+      "nombre": "País Vasco",
+      "vigencia": "2026",
+      "fuente": {
+        "titulo": "Calendario vacunal infantil 2026, Departamento de Salud, Gobierno Vasco",
+        "url": "https://www.euskadi.eus/contenidos/informacion/salud_infancia_vacunacion/es_def/adjuntos/2026/Calendario-vacunal-infantil-2026.pdf",
+        "web": "https://www.euskadi.eus/informacion/vacunacion-infantil-/web01-a2gaixo/es/",
+        "fechaDocumento": "2026-01-01",
+        "revisado": "2026-12-04"
+      },
+      "embarazo": [
+        {
+          "id": "dtpa-embarazo",
+          "vacuna": "dTpa",
+          "protege": [
+            "tosferina",
+            "difteria",
+            "tétanos"
+          ],
+          "cuando": "En cada embarazo, en el tercer trimestre"
+        },
+        {
+          "id": "gripe-embarazo",
+          "vacuna": "Gripe",
+          "protege": [
+            "gripe"
+          ],
+          "cuando": "En la temporada de gripe, en cualquier momento del embarazo"
+        }
+      ],
+      "dosis": [
+        {
+          "id": "pais-vasco-0m-hepatitis-b",
+          "edadMeses": 0,
+          "vacuna": "Hepatitis B",
+          "protege": [
+            "hepatitis B"
+          ],
+          "condicion": "Solo si la madre es portadora de hepatitis B (AgHBs) o no se le hizo la prueba (en las primeras 24 h)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "pais-vasco-0m-nirsevimab-anticuerpo-frente-a-vrs",
+          "edadMeses": 0,
+          "vacuna": "Nirsevimab (anticuerpo frente a VRS)",
+          "protege": [
+            "bronquiolitis por VRS"
+          ],
+          "condicion": "Nacidos de julio a septiembre, al empezar la campaña; los nacidos de octubre a marzo, al nacer",
+          "estacional": true
+        },
+        {
+          "id": "pais-vasco-2m-hexavalente",
+          "edadMeses": 2,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "pais-vasco-2m-neumococo-conjugada",
+          "edadMeses": 2,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "pais-vasco-2m-meningococo-b",
+          "edadMeses": 2,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "pais-vasco-2m-rotavirus-dosis-1",
+          "edadMeses": 2,
+          "vacuna": "Rotavirus (dosis 1)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "pais-vasco-4m-hexavalente",
+          "edadMeses": 4,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "pais-vasco-4m-neumococo-conjugada",
+          "edadMeses": 4,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "pais-vasco-4m-meningococo-b",
+          "edadMeses": 4,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "pais-vasco-4m-meningococo-acwy",
+          "edadMeses": 4,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "pais-vasco-4m-rotavirus-dosis-2",
+          "edadMeses": 4,
+          "vacuna": "Rotavirus (dosis 2)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "pais-vasco-6m-rotavirus-dosis-3",
+          "edadMeses": 6,
+          "vacuna": "Rotavirus (dosis 3)",
+          "protege": [
+            "rotavirus"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2025",
+          "nacidosDesde": "2025-01-01"
+        },
+        {
+          "id": "pais-vasco-6m-gripe-anual",
+          "edadMeses": 6,
+          "vacuna": "Gripe (anual)",
+          "protege": [
+            "gripe"
+          ],
+          "condicion": "Cada otoño, de 6 a 59 meses",
+          "estacional": true
+        },
+        {
+          "id": "pais-vasco-11m-hexavalente",
+          "edadMeses": 11,
+          "vacuna": "Hexavalente",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio",
+            "Haemophilus influenzae b",
+            "hepatitis B"
+          ]
+        },
+        {
+          "id": "pais-vasco-11m-neumococo-conjugada",
+          "edadMeses": 11,
+          "vacuna": "Neumococo conjugada",
+          "protege": [
+            "neumococo"
+          ]
+        },
+        {
+          "id": "pais-vasco-12m-meningococo-b",
+          "edadMeses": 12,
+          "vacuna": "Meningococo B",
+          "protege": [
+            "meningococo B"
+          ],
+          "condicion": "Nacidos desde el 1 de enero de 2023",
+          "nacidosDesde": "2023-01-01"
+        },
+        {
+          "id": "pais-vasco-12m-meningococo-acwy",
+          "edadMeses": 12,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ]
+        },
+        {
+          "id": "pais-vasco-12m-triple-virica",
+          "edadMeses": 12,
+          "vacuna": "Triple vírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas"
+          ]
+        },
+        {
+          "id": "pais-vasco-15m-varicela",
+          "edadMeses": 15,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ]
+        },
+        {
+          "id": "pais-vasco-48m-tetravirica",
+          "edadMeses": 48,
+          "vacuna": "Tetravírica",
+          "protege": [
+            "sarampión",
+            "rubeola",
+            "paperas",
+            "varicela"
+          ]
+        },
+        {
+          "id": "pais-vasco-72m-dtpa-vpi",
+          "edadMeses": 72,
+          "vacuna": "DTPa-VPI",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina",
+            "polio"
+          ]
+        },
+        {
+          "id": "pais-vasco-144m-meningococo-acwy",
+          "edadMeses": 144,
+          "vacuna": "Meningococo ACWY",
+          "protege": [
+            "meningococo A, C, W, Y"
+          ],
+          "condicion": "A los 12 años"
+        },
+        {
+          "id": "pais-vasco-144m-varicela",
+          "edadMeses": 144,
+          "vacuna": "Varicela",
+          "protege": [
+            "varicela"
+          ],
+          "condicion": "Solo si no ha pasado la varicela ni está vacunado (2 dosis)",
+          "soloEnAlgunosCasos": true
+        },
+        {
+          "id": "pais-vasco-144m-virus-del-papiloma-humano-1-dosis",
+          "edadMeses": 144,
+          "vacuna": "Virus del papiloma humano (1 dosis)",
+          "protege": [
+            "VPH"
+          ],
+          "condicion": "Chicas y chicos"
+        },
+        {
+          "id": "pais-vasco-192m-dtpa",
+          "edadMeses": 192,
+          "vacuna": "dTpa",
+          "protege": [
+            "difteria",
+            "tétanos",
+            "tosferina"
+          ],
+          "condicion": "A los 16 años"
+        }
+      ]
+    }
+  },
+  "formato": 1
+}

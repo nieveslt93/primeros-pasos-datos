@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-10",
   "nota": "Calendario infantil sistemático (población sana). Grupos de riesgo, prematuros y pautas de rescate no incluidos.",
   "comunidades": {
     "andalucia": {
@@ -585,7 +585,7 @@
       "fuente": {
         "titulo": "Calendario de vacunación 2025 y Circular 6/2026 de actualizaciones del Programa de Vacunaciones (11/09/2026), Consejería de Salud del Principado de Asturias. Nirsevimab, inicio del rotavirus y gripe en el embarazo, de la tabla de Asturias del CAV-AEP (04/03/2025)",
         "url": "https://www.astursalud.es/noticias/-/noticias/programa-de-vacunaciones",
-        "web": "https://www.astursalud.es/noticias/-/noticias/programa-de-vacunaciones",
+        "web": "https://www.astursalud.es/noticias/-/noticias/calendario-de-vacunacion-del-principado-de-asturias-2025",
         "fechaDocumento": "2026-09-11",
         "revisado": "2026-12-04"
       },
@@ -1415,9 +1415,9 @@
       "nombre": "Cantabria",
       "vigencia": "2026",
       "fuente": {
-        "titulo": "Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026, Consejería de Salud, Gobierno de Cantabria (Portal de vacunas de Cantabria). Nirsevimab, rotavirus, fechas de inicio y vacunas del embarazo, de la tabla de Cantabria del CAV-AEP (01/02/2026)",
-        "url": "https://sites.google.com/view/portaldevacunascantabria/inicio/calendarios-de-vacunaci%C3%B3n",
-        "web": "https://sites.google.com/view/portaldevacunascantabria/inicio/calendarios-de-vacunaci%C3%B3n",
+        "titulo": "Calendario común de vacunación e inmunización a lo largo de la vida en Cantabria 2026, Consejería de Salud, Gobierno de Cantabria (Portal de vacunación del Servicio Cántabro de Salud). Nirsevimab, rotavirus, fechas de inicio y vacunas del embarazo, de la tabla de Cantabria del CAV-AEP (01/02/2026)",
+        "url": "https://www.scsalud.es/portal-de-vacunacion",
+        "web": "https://www.scsalud.es/portal-de-vacunacion",
         "fechaDocumento": "2026-01-01",
         "revisado": "2026-12-04"
       },
@@ -2572,7 +2572,7 @@
       "fuente": {
         "titulo": "Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Ceuta 2025, Consejería de Sanidad y Servicios Sociales, Ciudad Autónoma de Ceuta",
         "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1946-diciembre/22703-bocce-6472-24-12-2024?Itemid=534",
-        "web": "https://www.ceuta.es/",
+        "web": "https://www.ceuta.es/ceuta/programas/calendario-vacunaciones",
         "fechaDocumento": "2024-12-24",
         "revisado": "2026-12-04"
       },
@@ -4846,7 +4846,7 @@
       "fuente": {
         "titulo": "Calendario de vacunaciones e inmunizaciones a lo largo de toda la vida. Navarra, 2026 (tabla resumen), Instituto de Salud Pública y Laboral de Navarra",
         "url": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026.+Tabla+Resumen+(1).pdf/72193058-b02a-04c9-1587-c995b1ca730c",
-        "web": "https://portalsalud.navarra.es/es/epidemiolog%C3%ADa",
+        "web": "https://portalsalud.navarra.es/documents/11746728/58599564/2026-03.+Calendario+de+vacunaciones+Navarra+2026.+Tabla+Resumen+(1).pdf/72193058-b02a-04c9-1587-c995b1ca730c",
         "fechaDocumento": "2026-04-01",
         "revisado": "2026-12-04"
       },
